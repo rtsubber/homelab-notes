@@ -33,6 +33,14 @@ of the code here by hand. I direct agents that do, and then I own the result.
 That document is the honest description of what that job actually is, what it is
 called, and the failure modes I catch.
 
+And the receipts:
+
+**[Things I caught](docs/catches.md)** — claims that looked right and weren't, and
+the specific check that found each one. Kept as a working ledger: every time
+something gets caught before it causes harm, it goes in, with the method named.
+The private ledger holds more than this file; this is the curated subset that
+survives a scrub scan for amounts, names and identifiers.
+
 ## What's running
 
 A single always-on host plus a second machine that never reboots for
