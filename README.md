@@ -26,6 +26,13 @@ The four habits below are the whole point:
    checklist I run before publishing anything, written after finding my own
    network identifiers sitting in a public repository.
 
+And the one that explains the rest:
+
+**[How I work with AI agents](docs/working-with-agents.md)** — I don't write most
+of the code here by hand. I direct agents that do, and then I own the result.
+That document is the honest description of what that job actually is, what it is
+called, and the failure modes I catch.
+
 ## What's running
 
 A single always-on host plus a second machine that never reboots for
