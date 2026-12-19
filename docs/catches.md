@@ -86,3 +86,15 @@ Every entry names how it was caught, because the method is the point. No amounts
 
 `privacy` `audit`
 
+## C-010 — The scrubber matched four-digit years
+
+**What it looked like:** A public catch entry mentioning a year would be safely publishable.
+
+**What was true:** The pattern \b\d{4,}\b matched '2026', so any entry naming a year was excluded from the public render.
+
+**Caught by** agent — Wrote a test entry mentioning 2026, ran the render, and read the exclusion list.
+
+**Why it mattered:** Seven real catches would have been silently dropped if any of them mentioned a year. Tightened to grouped-thousands (comma-separated) and kept the currency pattern.
+
+`scrub` `false-positive` `security`
+
